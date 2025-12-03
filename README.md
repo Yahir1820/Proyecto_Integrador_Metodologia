@@ -115,33 +115,6 @@ main.cpp
 │   └── reporteFinal()
 └── main()
 ```
-
-==== Sistema básico de gestión de productos ====
-1. Registrar productos
-2. Mostrar productos
-3. Ordenar productos
-4. Buscar productos
-5. Actualizar productos
-6. Generar reporte final
-7. Salir
-
-Seleccione una opción: 1
-
-Ingresa el número de productos a registrar: 3
-
-Producto 1: Mouse inalámbrico
-Precio: 299.99
-Cantidad de productos: 50
-
-Producto 2: Teclado mecánico
-Precio: 899.50
-Cantidad de productos: 30
-
-Producto 3: Monitor 24"
-Precio: 2499.00
-Cantidad de productos: 15
-```
-
 ## 👤 Información del estudiante
 
 - **Nombre**: Tejeda Jiménez Alan Yahir
